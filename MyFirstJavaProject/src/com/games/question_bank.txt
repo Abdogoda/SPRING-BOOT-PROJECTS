@@ -1,0 +1,139 @@
+What is a variable in programming?
+A fixed value that never changes
+A named container to store data
+A type of loop
+A function that prints output
+2
+
+Which symbol is used for assignment in most programming languages?
+==
+=
+=>
+->
+2
+
+What does the print() function do in Python?
+Takes user input
+Displays output on the screen
+Creates a new variable
+Loops through data
+2
+
+How do you write a single-line comment in Python?
+// This is a comment
+/* This is a comment */
+# This is a comment
+-- This is a comment
+3
+
+What data type is used to store text in Python?
+int
+float
+str
+bool
+3
+
+What is the correct way to get user input in Python?
+input()
+get()
+read()
+scan()
+1
+
+What does == mean in programming?
+Assignment
+Comparison (equal to)
+Greater than
+Addition
+2
+
+Which of the following is a Python list?
+{1, 2, 3}
+(1, 2, 3)
+[1, 2, 3]
+<1, 2, 3>
+3
+
+What is the purpose of a for loop?
+To make decisions
+To repeat code a specific number of times
+To store data
+To define a function
+2
+
+What does len() return in Python?
+The sum of all items
+The number of items in a collection
+The first item
+The data type
+2
+
+How do you define a function in Python?
+function myFunc()
+def myFunc():
+create myFunc()
+func myFunc()
+2
+
+What is a boolean value?
+A whole number
+True or False
+Text data
+A decimal number
+2
+
+Which method adds an item to the end of a list?
+add()
+push()
+append()
+insert()
+3
+
+What does the type() function do?
+Converts data types
+Returns the type of a value
+Creates a new variable
+Deletes a variable
+2
+
+How do you join two strings together in Python?
+Using * operator
+Using + operator
+Using - operator
+Using / operator
+2
+
+What is used with if to run code when the condition is False?
+then
+else
+while
+for
+2
+
+How do you convert a string '25' to integer?
+str(25)
+int('25')
+float('25')
+number('25')
+2
+
+What does a while loop do?
+Runs a fixed number of times
+Runs as long as a condition is True
+Runs only once
+Never runs
+2
+
+What is range(5) in Python?
+Numbers from 1 to 5
+Numbers from 0 to 4
+Numbers from 0 to 5
+Numbers from 5 to 10
+2
+
+Which keyword is used to start a conditional statement?
+for
+while
+if
+def
+3
